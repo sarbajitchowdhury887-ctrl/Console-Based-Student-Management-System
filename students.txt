@@ -1,0 +1,10 @@
+101,Rahul,BCA,85.5
+102,Ananya,BCA,92.0
+103,Kiran,BCA,78.0
+104,Meera,BCA,64.5
+105,Arjun,BCA,45.0
+106,Sneha,BCA,88.0
+107,Imran,BCA,71.0
+108,Priya,BCA,95.5
+109,Vikram,BCA,38.0
+110,Deepika,BBA,75.0
